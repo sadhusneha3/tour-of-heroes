@@ -1,0 +1,17 @@
+<!-- <h1>{{ value }}</h1> -->
+
+<h1>Hero List</h1>
+<ul class="heroes">
+    <li *ngFor="let hero of heros" (click)="onSelect(hero)" [class.selected]="hero === selectedHero">
+        <span class="badge">{{ hero.id}}</span> {{ hero.name }}
+    </li>
+</ul>
+<!-- <h1>{{ hero.name }} Details</h1>
+<div><span>id: </span>{{ hero.id}}</div> -->
+
+<!-- <div>
+    <label for="">Hero Name: </label>
+    <input type="text" [(ngModel)]="hero.name">
+</div> -->
+
+<app-hero-detail [hero]="selectedHero"></app-hero-detail>
